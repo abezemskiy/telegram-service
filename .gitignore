@@ -1,0 +1,34 @@
+# Environment
+.env
+
+# Binaries
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+telegram-service
+telegram-service
+
+# Build artifacts
+*.out
+*.test
+coverage.out
+cover.out
+
+# Go workspace files
+go.work
+go.work.sum
+
+# IDE / editor
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local runtime data
+data/

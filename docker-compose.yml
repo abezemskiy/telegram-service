@@ -1,0 +1,13 @@
+services:
+  telegram-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: telegram-service:latest
+    restart: unless-stopped
+    ports:
+      - "${GRPC_PORT:-50051}:50051"
+    environment:
+      TG_APP_ID: "${TG_APP_ID}"
+      TG_APP_HASH: "${TG_APP_HASH}"
+      GRPC_ADDR: ":50051"
